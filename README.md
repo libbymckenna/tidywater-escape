@@ -3,6 +3,8 @@
 A mystery puzzle game that teaches the [tidywater](https://github.com/BrownandCaldwell-Public/tidywater) R package and
 the drinking water chemistry underneath it.
 
+**Play it:** https://01a237bb-1690-3bb9-25d7-b9902fcabbf5.share.connect.posit.cloud/
+
 You wake up as **Drip**, a droplet and the last retained sample in a sealed treatment plant. The previous Operator
 vanished after "the Incident" and left a note: *"Don't trust my numbers."* Explore each wing of the plant, solve its
 puzzles, collect its Seal, and find out what really happened before the Distribution Gate will open.
